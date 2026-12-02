@@ -1,0 +1,7 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+*.pdf
+!public/field-notes.pdf
+*.zip
